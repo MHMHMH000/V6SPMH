@@ -9,8 +9,6 @@ MHf892c2ee-
 MH8d110de-
 MH301dcc1a-
 #KATBER
-MHfb32ac5d-
-MH811c90b-
 MH4fa72ca9-
 MH89dfc802-
 MH83bdc81e-
